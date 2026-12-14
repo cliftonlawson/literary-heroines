@@ -1,4 +1,4 @@
-window.SHOPIFY_STORE_DOMAIN = "literaryheroines.myshopify.com";
+window.SHOP_STORE_URL = "https://shop.literaryheroines.com";
 
 window.SHOP_PRODUCTS = [
   {
@@ -9,17 +9,13 @@ window.SHOP_PRODUCTS = [
     author: "Jane Austen",
     era: "1813",
     description: "A painterly Pemberley tee for wit, independence, long walks, and the pleasure of not suffering fools.",
-    price: "From $27.99",
+    price: "From $27.92",
     itemDetail: "Softstyle T-shirt",
     categories: ["T-Shirts", "Austen", "Pride & Prejudice", "Elizabeth"],
-    image: "https://cdn.shopify.com/s/files/1/0993/8606/5207/files/4645319821569493062_2048.jpg?v=1782328313",
+    image: "assets/merch/shop/elizabeth-bennet-t-shirt.jpg",
     alt: "Elizabeth Bennet Literary Heroines T-shirt",
-    shopifyHandle: "elizabeth-literary-heroines-t-shirt-pride-and-prejudice-jane-austen-shirt",
-    shopifyProductUrl: "https://literaryheroines.myshopify.com/products/elizabeth-literary-heroines-t-shirt-pride-and-prejudice-jane-austen-shirt?variant=52516311695671",
+    printifyProductId: "36137903",
     ctaLabel: "Shop T-Shirt",
-    variants: {
-      "T-Shirt": "52516311695671",
-    },
   },
   {
     id: "anne-elliot-t-shirt",
@@ -29,17 +25,13 @@ window.SHOP_PRODUCTS = [
     author: "Jane Austen",
     era: "1817",
     description: "A sea-cliff tee for patient hearts, second chances, and feelings carried faithfully for years.",
-    price: "From $27.99",
+    price: "From $27.92",
     itemDetail: "Softstyle T-shirt",
     categories: ["T-Shirts", "Austen", "Persuasion", "Anne"],
-    image: "https://cdn.shopify.com/s/files/1/0993/8606/5207/files/18301292445772536585_2048.jpg?v=1782337625",
+    image: "assets/merch/shop/anne-elliot-t-shirt.jpg",
     alt: "Anne Elliot Literary Heroines T-shirt",
-    shopifyHandle: "anne-elliot-t-shirt-persuasion-jane-austen",
-    shopifyProductUrl: "https://literaryheroines.myshopify.com/products/anne-elliot-t-shirt-persuasion-jane-austen?variant=52520477720887",
+    printifyProductId: "36137892",
     ctaLabel: "Shop T-Shirt",
-    variants: {
-      "T-Shirt": "52520477720887",
-    },
   },
   {
     id: "catherine-earnshaw-t-shirt",
@@ -49,17 +41,13 @@ window.SHOP_PRODUCTS = [
     author: "Emily Bronte",
     era: "1847",
     description: "A moorland tee for wild weather, untameable feeling, and refusing to belong to four walls.",
-    price: "From $27.99",
+    price: "From $27.92",
     itemDetail: "Softstyle T-shirt",
     categories: ["T-Shirts", "Bronte"],
-    image: "https://cdn.shopify.com/s/files/1/0993/8606/5207/files/13579919745717275956_2048.jpg?v=1782337128",
+    image: "assets/merch/shop/catherine-earnshaw-t-shirt.jpg",
     alt: "Catherine Earnshaw Literary Heroines T-shirt",
-    shopifyHandle: "catherine-earnshaw-t-shirt-wuthering-heights-emily-bronte",
-    shopifyProductUrl: "https://literaryheroines.myshopify.com/products/catherine-earnshaw-t-shirt-wuthering-heights-emily-bronte?variant=52520572158263",
+    printifyProductId: "36137899",
     ctaLabel: "Shop T-Shirt",
-    variants: {
-      "T-Shirt": "52520572158263",
-    },
   },
   {
     id: "elinor-dashwood-t-shirt",
@@ -69,17 +57,13 @@ window.SHOP_PRODUCTS = [
     author: "Jane Austen",
     era: "1811",
     description: "A composed Barton Cottage tee for hidden feeling, quiet steadiness, and holding everything together.",
-    price: "From $27.99",
+    price: "From $27.92",
     itemDetail: "Softstyle T-shirt",
     categories: ["T-Shirts", "Austen", "Sense & Sensibility"],
-    image: "https://cdn.shopify.com/s/files/1/0993/8606/5207/files/7294648189784103453_2048.jpg?v=1782341020",
+    image: "assets/merch/shop/elinor-dashwood-t-shirt.jpg",
     alt: "Elinor Dashwood Literary Heroines T-shirt",
-    shopifyHandle: "elinor-dashwood-t-shirt-sense-and-sensibility-jane-austen",
-    shopifyProductUrl: "https://literaryheroines.myshopify.com/products/elinor-dashwood-t-shirt-sense-and-sensibility-jane-austen?variant=52520647229751",
+    printifyProductId: "36137889",
     ctaLabel: "Shop T-Shirt",
-    variants: {
-      "T-Shirt": "52520647229751",
-    },
   },
   {
     id: "jane-eyre-t-shirt",
@@ -89,17 +73,13 @@ window.SHOP_PRODUCTS = [
     author: "Charlotte Bronte",
     era: "1847",
     description: "A Thornfield tee for principled spirits, storm-dark skies, and refusing to become smaller.",
-    price: "From $27.99",
+    price: "From $27.92",
     itemDetail: "Softstyle T-shirt",
     categories: ["T-Shirts", "Bronte", "Jane"],
-    image: "https://cdn.shopify.com/s/files/1/0993/8606/5207/files/2972069701173592305_2048.jpg?v=1782354367",
+    image: "assets/merch/shop/jane-eyre-t-shirt.jpg",
     alt: "Jane Eyre Literary Heroines T-shirt",
-    shopifyHandle: "jane-eyre-t-shirt-charlotte-bronte",
-    shopifyProductUrl: "https://literaryheroines.myshopify.com/products/jane-eyre-t-shirt-charlotte-bronte?variant=52520690680119",
+    printifyProductId: "36137885",
     ctaLabel: "Shop T-Shirt",
-    variants: {
-      "T-Shirt": "52520690680119",
-    },
   },
   {
     id: "emma-woodhouse-t-shirt",
@@ -109,17 +89,13 @@ window.SHOP_PRODUCTS = [
     author: "Jane Austen",
     era: "1815",
     description: "A Hartfield garden tee for clever plans, magnificent confidence, and the occasional necessary correction.",
-    price: "From $27.99",
+    price: "From $27.92",
     itemDetail: "Softstyle T-shirt",
     categories: ["T-Shirts", "Austen", "Emma"],
-    image: "https://cdn.shopify.com/s/files/1/0993/8606/5207/files/245882871642598675_2048.jpg?v=1782352992",
+    image: "assets/merch/shop/emma-woodhouse-t-shirt.jpg",
     alt: "Emma Woodhouse Literary Heroines T-shirt",
-    shopifyHandle: "emma-woodhouse-t-shirt-emma-jane-austen",
-    shopifyProductUrl: "https://literaryheroines.myshopify.com/products/emma-woodhouse-t-shirt-emma-jane-austen?variant=52520825717047",
+    printifyProductId: "36137888",
     ctaLabel: "Shop T-Shirt",
-    variants: {
-      "T-Shirt": "52520825717047",
-    },
   },
   {
     id: "marianne-dashwood-t-shirt",
@@ -129,17 +105,13 @@ window.SHOP_PRODUCTS = [
     author: "Jane Austen",
     era: "1811",
     description: "A spirited Devonshire tee for music, weather, and feeling everything at full volume.",
-    price: "From $27.99",
+    price: "From $27.92",
     itemDetail: "Softstyle T-shirt",
     categories: ["T-Shirts", "Austen", "Sense & Sensibility"],
-    image: "https://cdn.shopify.com/s/files/1/0993/8606/5207/files/13361157948818717420_2048.jpg?v=1782355658",
+    image: "assets/merch/shop/marianne-dashwood-t-shirt.jpg",
     alt: "Marianne Dashwood Literary Heroines T-shirt",
-    shopifyHandle: "marianne-dashwood-t-shirt-sense-and-sensibility-jane-austen",
-    shopifyProductUrl: "https://literaryheroines.myshopify.com/products/marianne-dashwood-t-shirt-sense-and-sensibility-jane-austen?variant=52520920318263",
+    printifyProductId: "36137884",
     ctaLabel: "Shop T-Shirt",
-    variants: {
-      "T-Shirt": "52520920318263",
-    },
   },
   {
     id: "jane-bennet-t-shirt",
@@ -149,17 +121,13 @@ window.SHOP_PRODUCTS = [
     author: "Jane Austen",
     era: "1813",
     description: "A sunny drawing-room tee for generous hearts and the bravery of believing well of people.",
-    price: "From $27.99",
+    price: "From $27.92",
     itemDetail: "Softstyle T-shirt",
     categories: ["T-Shirts", "Austen", "Pride & Prejudice", "Jane"],
-    image: "https://cdn.shopify.com/s/files/1/0993/8606/5207/files/2584634955771765737_2048.jpg?v=1782358113",
+    image: "assets/merch/shop/jane-bennet-t-shirt.jpg",
     alt: "Jane Bennet Literary Heroines T-shirt",
-    shopifyHandle: "jane-bennet-t-shirt-pride-and-prejudice-jane-austen",
-    shopifyProductUrl: "https://literaryheroines.myshopify.com/products/jane-bennet-t-shirt-pride-and-prejudice-jane-austen?variant=52520968749367",
+    printifyProductId: "36137883",
     ctaLabel: "Shop T-Shirt",
-    variants: {
-      "T-Shirt": "52520968749367",
-    },
   },
   {
     id: "jo-march-t-shirt",
@@ -169,17 +137,13 @@ window.SHOP_PRODUCTS = [
     author: "Louisa May Alcott",
     era: "1868",
     description: "A sunlit writing-room tee for restless creators, loyal sisters, and choosing the story every time.",
-    price: "From $27.99",
+    price: "From $27.92",
     itemDetail: "Softstyle T-shirt",
     categories: ["T-Shirts", "Alcott", "Jo"],
-    image: "https://cdn.shopify.com/s/files/1/0993/8606/5207/files/4947746770632328024_2048.jpg?v=1782404691",
+    image: "assets/merch/shop/jo-march-t-shirt.jpg",
     alt: "Jo March Literary Heroines T-shirt",
-    shopifyHandle: "jo-march-t-shirt-little-women-louisa-may-alcott",
-    shopifyProductUrl: "https://literaryheroines.myshopify.com/products/jo-march-t-shirt-little-women-louisa-may-alcott?variant=52522137321783",
+    printifyProductId: "36137881",
     ctaLabel: "Shop T-Shirt",
-    variants: {
-      "T-Shirt": "52522137321783",
-    },
   },
   {
     id: "elizabeth-bennet-puzzle",
@@ -194,11 +158,7 @@ window.SHOP_PRODUCTS = [
     categories: ["Puzzles", "Austen", "Pride & Prejudice", "Elizabeth"],
     image: "assets/Literary Heroines - NEW Elizabeth Bennet.webp?v=20260622-final",
     alt: "Elizabeth Bennet literary heroine puzzle artwork",
-    shopifyHandle: "elizabeth-bennet-pride-and-prejudice-literary-heroines-jigsaw-puzzle-500-piece",
-    shopifyProductUrl: "https://literaryheroines.myshopify.com/products/elizabeth-bennet-pride-and-prejudice-literary-heroines-jigsaw-puzzle-500-piece?variant=52513014579511",
-    variants: {
-      Puzzle: "52513014579511",
-    },
+    printifyProductId: "36137912",
   },
   {
     id: "jane-bennet-puzzle",
@@ -213,11 +173,7 @@ window.SHOP_PRODUCTS = [
     categories: ["Puzzles", "Austen", "Pride & Prejudice", "Jane"],
     image: "assets/Literary Heroines - Jane Bennet Sweet Draft.webp?v=20260622-final",
     alt: "Jane Bennet literary heroine puzzle artwork",
-    shopifyHandle: "jane-bennet-puzzle-pride-and-prejudice-literary-heroines-jigsaw-puzzle-500-pieces",
-    shopifyProductUrl: "https://literaryheroines.myshopify.com/products/jane-bennet-puzzle-pride-and-prejudice-literary-heroines-jigsaw-puzzle-500-pieces?variant=52513097613623",
-    variants: {
-      Puzzle: "52513097613623",
-    },
+    printifyProductId: "36137914",
   },
   {
     id: "emma-woodhouse-puzzle",
@@ -232,11 +188,7 @@ window.SHOP_PRODUCTS = [
     categories: ["Puzzles", "Austen", "Emma"],
     image: "assets/emma-woodhouse-sketch-portrait.webp?v=20260622-final",
     alt: "Emma Woodhouse literary heroine puzzle artwork",
-    shopifyHandle: "emma-woodhouse-puzzle-jane-austen-literary-heroines-jigsaw-puzzle-500-piece",
-    shopifyProductUrl: "https://literaryheroines.myshopify.com/products/emma-woodhouse-puzzle-jane-austen-literary-heroines-jigsaw-puzzle-500-piece?variant=52513019658551",
-    variants: {
-      Puzzle: "52513019658551",
-    },
+    printifyProductId: "36137911",
   },
   {
     id: "anne-elliot-puzzle",
@@ -251,11 +203,7 @@ window.SHOP_PRODUCTS = [
     categories: ["Puzzles", "Austen", "Persuasion", "Anne"],
     image: "assets/Literary Heroines - Anne Elliot Ocean Thin Lips Draft.webp?v=20260622-final",
     alt: "Anne Elliot literary heroine puzzle artwork",
-    shopifyHandle: "title-anne-elliot-puzzle-persuasion-literary-heroines-jigsaw-puzzle-500-pieces",
-    shopifyProductUrl: "https://literaryheroines.myshopify.com/products/title-anne-elliot-puzzle-persuasion-literary-heroines-jigsaw-puzzle-500-pieces?variant=52513028243767",
-    variants: {
-      Puzzle: "52513028243767",
-    },
+    printifyProductId: "36137902",
   },
   {
     id: "marianne-dashwood-puzzle",
@@ -270,11 +218,7 @@ window.SHOP_PRODUCTS = [
     categories: ["Puzzles", "Austen", "Sense & Sensibility"],
     image: "assets/marianne-dashwood-sketch-portrait.webp?v=20260622-final",
     alt: "Marianne Dashwood literary heroine puzzle artwork",
-    shopifyHandle: "marianne-dashwood-puzzle-sense-and-sensibility-literary-heroines-jigsaw-puzzle-500-pieces",
-    shopifyProductUrl: "https://literaryheroines.myshopify.com/products/marianne-dashwood-puzzle-sense-and-sensibility-literary-heroines-jigsaw-puzzle-500-pieces?variant=52513121567031",
-    variants: {
-      Puzzle: "52513121567031",
-    },
+    printifyProductId: "36137916",
   },
   {
     id: "elinor-dashwood-puzzle",
@@ -289,11 +233,7 @@ window.SHOP_PRODUCTS = [
     categories: ["Puzzles", "Austen", "Sense & Sensibility"],
     image: "assets/Literary Heroines - Elinor Dashwood Serious Draft.webp?v=20260622-final",
     alt: "Elinor Dashwood literary heroine puzzle artwork",
-    shopifyHandle: "elinor-dashwood-sense-and-sensibility-literary-heroines-jigsaw-puzzle-500-piece",
-    shopifyProductUrl: "https://literaryheroines.myshopify.com/products/elinor-dashwood-sense-and-sensibility-literary-heroines-jigsaw-puzzle-500-piece?variant=52513014513975",
-    variants: {
-      Puzzle: "52513014513975",
-    },
+    printifyProductId: "36137910",
   },
   {
     id: "jane-eyre-puzzle",
@@ -308,11 +248,7 @@ window.SHOP_PRODUCTS = [
     categories: ["Puzzles", "Bronte", "Jane"],
     image: "assets/Literary Heroines - Jane Eyre.webp?v=20260622-final",
     alt: "Jane Eyre literary heroine puzzle artwork",
-    shopifyHandle: "jane-eyre-puzzle-charlotte-bronte-literary-heroines-jigsaw-puzzle-500-pieces",
-    shopifyProductUrl: "https://literaryheroines.myshopify.com/products/jane-eyre-puzzle-charlotte-bronte-literary-heroines-jigsaw-puzzle-500-pieces?variant=52513116455223",
-    variants: {
-      Puzzle: "52513116455223",
-    },
+    printifyProductId: "36137915",
   },
   {
     id: "catherine-earnshaw-puzzle",
@@ -327,11 +263,7 @@ window.SHOP_PRODUCTS = [
     categories: ["Puzzles", "Bronte"],
     image: "assets/Literary Heroines - Catherine Earnshaw Fuller Lips Draft.webp?v=20260622-final",
     alt: "Catherine Earnshaw literary heroine puzzle artwork",
-    shopifyHandle: "catherine-earnshaw-wuthering-heights-jigsaw-puzzle-for-book-lovers-500-piece",
-    shopifyProductUrl: "https://literaryheroines.myshopify.com/products/catherine-earnshaw-wuthering-heights-jigsaw-puzzle-for-book-lovers-500-piece?variant=52513012973879",
-    variants: {
-      Puzzle: "52513012973879",
-    },
+    printifyProductId: "36137913",
   },
   {
     id: "jo-march-puzzle",
@@ -346,36 +278,14 @@ window.SHOP_PRODUCTS = [
     categories: ["Puzzles", "Alcott", "Jo"],
     image: "assets/jo-march-sketch-portrait.webp?v=20260622-final",
     alt: "Jo March literary heroine puzzle artwork",
-    shopifyHandle: "jo-march-puzzle-little-women-literary-heroines-jigsaw-puzzle-for-book-lovers-500-piece",
-    shopifyProductUrl: "https://literaryheroines.myshopify.com/products/jo-march-puzzle-little-women-literary-heroines-jigsaw-puzzle-for-book-lovers-500-piece?variant=52513022771511",
-    variants: {
-      Puzzle: "52513022771511",
-    },
+    printifyProductId: "36137909",
   },
 ];
 
-window.getShopifyProductUrl = function getShopifyProductUrl(product) {
-  if (product.shopifyProductUrl) {
-    return product.shopifyProductUrl;
-  }
-
-  if (window.SHOPIFY_STORE_DOMAIN && product.shopifyHandle) {
-    return `https://${window.SHOPIFY_STORE_DOMAIN}/products/${product.shopifyHandle}`;
-  }
-
-  return "";
-};
-
-window.getShopifyCartUrl = function getShopifyCartUrl(product, option = "Puzzle", quantity = 1) {
-  const variantId = product.variants && product.variants[option];
-
-  if (!window.SHOPIFY_STORE_DOMAIN || !variantId) {
+window.getShopProductUrl = function getShopProductUrl(product) {
+  if (!product.printifyProductId) {
     return "";
   }
 
-  return `https://${window.SHOPIFY_STORE_DOMAIN}/cart/${variantId}:${quantity}`;
-};
-
-window.getShopifyCheckoutUrl = function getShopifyCheckoutUrl(product, option = "Puzzle") {
-  return window.getShopifyProductUrl(product) || window.getShopifyCartUrl(product, option);
+  return `${window.SHOP_STORE_URL}/product/${product.printifyProductId}`;
 };

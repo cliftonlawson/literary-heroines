@@ -583,8 +583,7 @@
       <section class="shop-section">
         <div class="product-grid" id="productGrid" aria-live="polite"></div>
         <p class="integration-note">
-          Checkout opens through Shopify, with production and fulfillment handled
-          by Printify.
+          Checkout opens at shop.literaryheroines.com.
         </p>
 
         <aside class="result-callout">
@@ -597,7 +596,7 @@
         </aside>
       </section>
     </main>
-    <script src="assets/shop-products.js?v=20260625-shop-filters"></script>
+    <script src="assets/shop-products.js?v=20261214-printify"></script>
     <script>
       const productGrid = document.querySelector("#productGrid");
       const filterButtons = [...document.querySelectorAll("[data-filter]")];
@@ -621,11 +620,10 @@
       }
 
       function createProductCard(product) {
-        const checkoutUrl = getShopifyCheckoutUrl(product);
-        const productUrl = getShopifyProductUrl(product);
-        const buttonAttributes = checkoutUrl
-          ? `href="${checkoutUrl}" target="_blank" rel="noopener"`
-          : `href="#" aria-disabled="true" title="Add the Shopify product URL, handle, or variant ID in assets/shop-products.js"`;
+        const productUrl = getShopProductUrl(product);
+        const buttonAttributes = productUrl
+          ? `href="${productUrl}" target="_blank" rel="noopener"`
+          : `href="#" aria-disabled="true" title="This product is currently unavailable"`;
         const productLink = productUrl
           ? `<a class="product-link" href="${productUrl}" target="_blank" rel="noopener">Details</a>`
           : "";
